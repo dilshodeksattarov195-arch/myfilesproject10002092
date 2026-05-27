@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "uploaderrrocess",
+        "uuid": 20545532,
+        "checksum": "mikqjp"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
